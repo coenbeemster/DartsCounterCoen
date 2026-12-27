@@ -12,6 +12,7 @@ dependencies = [
     "opencv-python>=5.1.0.95",
     "pyqt6>=6.12.2",
     "pyqt6-webengine>=6.140.1",
+    "ultralytics>=8.4.263",
 ]
 
 [project.scripts]

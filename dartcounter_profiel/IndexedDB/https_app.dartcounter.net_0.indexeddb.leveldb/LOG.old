@@ -1,0 +1,13 @@
+2026/12/27-22:24:27.093 b58 Reusing MANIFEST C:\Users\Coen\DartsScoring\DartsCounterCoen\dartcounter_profiel\IndexedDB\https_app.dartcounter.net_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/27-22:24:27.105 b58 Recovering log #7
+2026/12/27-22:24:27.106 b58 Reusing old log C:\Users\Coen\DartsScoring\DartsCounterCoen\dartcounter_profiel\IndexedDB\https_app.dartcounter.net_0.indexeddb.leveldb/000007.log 
+2026/12/27-22:24:27.222 6fb8 Level-0 table #11: started
+2026/12/27-22:24:27.228 6fb8 Level-0 table #11: 7136 bytes OK
+2026/12/27-22:24:27.232 6fb8 Delete type=0 #7
+2026/12/27-22:24:27.233 b58 Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at '\x00\x07\x00\x00\x05' @ 1898 : 1
+2026/12/27-22:24:27.233 b58 Compacting 1@0 + 1@1 files
+2026/12/27-22:24:27.241 b58 Generated table #12@0: 775 keys, 11019 bytes
+2026/12/27-22:24:27.241 b58 Compacted 1@0 + 1@1 files => 11019 bytes
+2026/12/27-22:24:27.244 b58 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/27-22:24:27.245 b58 Delete type=2 #11
+2026/12/27-22:24:27.246 b58 Manual compaction at level-0 from '\x00\x07\x00\x00\x05' @ 1898 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)

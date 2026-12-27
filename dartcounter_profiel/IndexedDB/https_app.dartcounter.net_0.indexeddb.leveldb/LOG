@@ -1,6 +1,21 @@
-2026/12/27-21:58:02.883 4294 Creating DB C:\Users\Coen\DartsScoring\DartsCounterCoen\dartcounter_profiel\IndexedDB\https_app.dartcounter.net_0.indexeddb.leveldb since it was missing.
-2026/12/27-21:58:02.907 4294 Reusing MANIFEST C:\Users\Coen\DartsScoring\DartsCounterCoen\dartcounter_profiel\IndexedDB\https_app.dartcounter.net_0.indexeddb.leveldb/MANIFEST-000001
-2026/12/27-21:58:03.183 38dc Level-0 table #5: started
-2026/12/27-21:58:03.203 38dc Level-0 table #5: 2471 bytes OK
-2026/12/27-21:58:03.206 38dc Delete type=0 #3
-2026/12/27-21:58:03.207 4294 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/27-22:25:28.545 1420 Reusing MANIFEST C:\Users\Coen\DartsScoring\DartsCounterCoen\dartcounter_profiel\IndexedDB\https_app.dartcounter.net_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/27-22:25:28.558 1420 Recovering log #10
+2026/12/27-22:25:28.559 1420 Reusing old log C:\Users\Coen\DartsScoring\DartsCounterCoen\dartcounter_profiel\IndexedDB\https_app.dartcounter.net_0.indexeddb.leveldb/000010.log 
+2026/12/27-22:25:28.560 1420 Delete type=2 #8
+2026/12/27-22:25:28.729 1420 Level-0 table #15: started
+2026/12/27-22:25:28.740 1420 Level-0 table #15: 7127 bytes OK
+2026/12/27-22:25:28.743 1420 Delete type=0 #10
+2026/12/27-22:25:28.745 1420 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 2109 : 1
+2026/12/27-22:25:28.746 1420 Compacting 1@0 + 1@1 files
+2026/12/27-22:25:28.754 1420 Generated table #16@0: 783 keys, 10990 bytes
+2026/12/27-22:25:28.754 1420 Compacted 1@0 + 1@1 files => 10990 bytes
+2026/12/27-22:25:28.757 1420 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/27-22:25:28.758 1420 Delete type=2 #15
+2026/12/27-22:25:28.759 1420 Manual compaction at level-0 from '\x00\x08\x00\x00\x05' @ 2109 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/12/27-22:39:05.082 4f1c Compacting 1@1 + 1@2 files
+2026/12/27-22:39:05.123 4f1c Generated table #17@1: 238 keys, 6426 bytes
+2026/12/27-22:39:05.123 4f1c Compacted 1@1 + 1@2 files => 6426 bytes
+2026/12/27-22:39:05.126 4f1c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/27-22:39:05.128 4f1c Delete type=2 #5
+2026/12/27-22:39:05.128 4f1c Delete type=2 #12
+2026/12/27-22:39:05.129 4f1c Delete type=2 #16
