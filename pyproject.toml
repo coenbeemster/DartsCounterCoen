@@ -1,0 +1,22 @@
+[project]
+name = "dartscountercoen"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Coen Beemster", email = "beemstercoen@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "pyqt6>=6.12.2",
+    "pyqt6-webengine>=6.140.1",
+]
+
+[project.scripts]
+dartscountercoen = "dartscountercoen:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
